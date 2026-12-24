@@ -5,25 +5,25 @@ class TermLlm < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/term-llm/term-llm/releases/download/v0.9.165/term-llm_0.9.165_darwin_arm64.tar.gz"
-      sha256 "2cb50799effde70829ad84bfa9098e59fcdeef205c6d2c2c300f331b300d15a6"
+      url "https://github.com/term-llm/term-llm/releases/download/v0.9.166/term-llm_0.9.166_darwin_arm64.tar.gz"
+      sha256 "8c47e745f093ce337fb04da7b3974e0f3ac8cb903a16d3b04ac0301c4d09be52"
     end
 
     on_intel do
-      url "https://github.com/term-llm/term-llm/releases/download/v0.9.165/term-llm_0.9.165_darwin_amd64.tar.gz"
-      sha256 "4441da2277d7adbcc7fd69777ceba75ea3590e8cb7665fa386a4d99eed13d131"
+      url "https://github.com/term-llm/term-llm/releases/download/v0.9.166/term-llm_0.9.166_darwin_amd64.tar.gz"
+      sha256 "6f94ebc32a37134b9db4e3f4f565009068cbd6e9542c2c04f4eb540fa33cc1a2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/term-llm/term-llm/releases/download/v0.9.165/term-llm_0.9.165_linux_arm64.tar.gz"
-      sha256 "2942728dc14d05793748d7d76786d3c174dd54c868c196a45c99794a98749412"
+      url "https://github.com/term-llm/term-llm/releases/download/v0.9.166/term-llm_0.9.166_linux_arm64.tar.gz"
+      sha256 "88524fdbe839932dc05f83837787a465d0924850e0dcc267145d82ec10163c62"
     end
 
     on_intel do
-      url "https://github.com/term-llm/term-llm/releases/download/v0.9.165/term-llm_0.9.165_linux_amd64.tar.gz"
-      sha256 "0188564cbe33216a8b5271b209efddb91331639a312ac2a74371f73783ddb1dc"
+      url "https://github.com/term-llm/term-llm/releases/download/v0.9.166/term-llm_0.9.166_linux_amd64.tar.gz"
+      sha256 "c10d484bffe365c8eb24877494a0217f6870d2fa3d99ea0e519e700aab5a2079"
     end
   end
 
